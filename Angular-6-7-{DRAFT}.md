@@ -17,7 +17,7 @@ Editez le fichier `angular.json`  et dans la section architect/build de votre ap
    ]
 ```
 
-Vous pouvez vérifier que le bootstrap est bien chargé en ajoutant un simple bouton dans `app.component.html` généré lors de la création de votre projet angular
+Vous pouvez vérifier que le bootstrap est bien chargé en observant la police de caractère appliquée à votre projet ou en ajoutant un simple bouton dans `app.component.html` généré lors de la création de votre projet angular
 ```html 
  <button class="btn btn-primary">BootStrap</button>
 ``` 
