@@ -13,7 +13,7 @@ Editez le fichier `angular.json`  et dans la section architect/build de votre ap
      "src/styles.css"
    ],
    "scripts": [
-     "node_modules/@sncf/bootstrap-sncf.metier/dist/bootstrap-sncf.min.js"
+     //"node_modules/@sncf/bootstrap-sncf.metier/dist/bootstrap-sncf.min.js"
    ]
 ```
 
